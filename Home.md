@@ -1,3 +1,6 @@
 # Vinimini - Interactive Website
 
-Mijn Website __url__: https://ibadr49.github.io/fix-the-flow-interactive-website/
+
+- [Development lifecycle](https://github.com/iBadr49/fix-the-flow-interactive-website/wiki/Interactive-Component)
+
+
