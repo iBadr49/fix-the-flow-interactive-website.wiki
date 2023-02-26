@@ -30,11 +30,11 @@ function inputClick(){
 Ik moet nog wat aanpassingen doen, eigenlijk nog wat extra text/vragen toevoegen dat ga ik de aankomende dagen/week aan werken maar voor nu mijn Website in online te vinden op mijn **Github** page.
 
 ## "Users" Test
-### Anouk
+- Anouk
 Anouk: "Misschien is het mooier als ik een tijd kan laten zien na het beschrijven onderin ofzo om te weten wanneer en hoe laat je die formulier hebt ingevuld!"
 
-### Maaike
+- Maaike
 Maaike:"Het is beter als ik op agenda klik en gelijk wordt gebracht naar het logboek waar ik kan beschrijven hoe het ging."
 
-### Marco
+- Marco
 Marco:"Het is niet duidelijk dat er een logboek onder de agenda is. Voeg misschien een navigatie toe waar je kan zien dat er meer opties zijn. Je kunt ook de agenda en logboek op aparte pagina’s zetten in plaats van agenda/logboek."
