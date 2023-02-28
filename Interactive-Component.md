@@ -30,7 +30,7 @@ function inputClick(){
 ```
 
 ## Integreren
-Ik moet nog wat aanpassingen doen, eigenlijk nog wat extra text/vragen toevoegen dat ga ik de aankomende dagen/week aan werken maar voor nu mijn Website in online te vinden op mijn **Github** page.
+Ik moet nog wat aanpassingen doen, eigenlijk nog wat extra text/vragen toevoegen dat ga ik de aankomende dagen/week aan ga werken maar voor nu mijn Website in online te vinden op mijn **Github** page. <br>
 
 ## "Users" Test
 - **Anouk** <br>
@@ -41,3 +41,6 @@ Maaike:"Het is beter als ik op agenda klik en gelijk wordt gebracht naar het log
 
 - **Marco** <br>
 Marco:"Het is niet duidelijk dat er een logboek onder de agenda is. Voeg misschien een navigatie toe waar je kan zien dat er meer opties zijn. Je kunt ook de agenda en logboek op aparte pagina’s zetten in plaats van agenda/logboek."
+- **Justus**  <br>
+Zie hieronder feedback die ik van Justus heb gekregen.
+<img width="738" alt="image" src="https://user-images.githubusercontent.com/112857932/221863302-d81da717-0bc7-41da-b813-d24093cc87c0.png">
